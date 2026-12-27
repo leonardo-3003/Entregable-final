@@ -1,0 +1,6 @@
+salidas/
+node_modules/
+*.pem
+*.key
+.env
+Escenario de estudio_Semana_1.pdf
